@@ -28,3 +28,4 @@ version_2: This version contains the web server with Connexion added and the fir
 version_3: This version contains the completed people API with all supported URL endpoints.  
 version_4: This version contains the completed API and a single page web application to demonstrate it.  
 
+<img src="https://github.com/peternortonuk/reference/blob/master/_images/API%20design%20for%20the%20people%20collection.PNG" width="600">
