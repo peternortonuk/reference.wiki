@@ -15,6 +15,13 @@ Now let’s add a REST API endpoint. To do this, you’ll use the **Connexion** 
 `> # Read the swagger.yml file to configure the endpoints`  
 `> app.add_api('swagger.yml')`
 
+
+# Building Out the Complete API
+<img src="https://github.com/peternortonuk/reference/blob/master/_images/API%20design%20for%20the%20people%20collection.PNG" width="600">
+
+# Demonstration Single-Page Application
+
+# Example Code
 Here's the source code:
 [https://github.com/realpython/materials/tree/master/flask-connexion-rest](https://github.com/realpython/materials/tree/master/flask-connexion-rest)
 
@@ -23,7 +30,3 @@ version_2: This version contains the web server with Connexion added and the fir
 version_3: This version contains the completed people API with all supported URL endpoints.  
 version_4: This version contains the completed API and a single page web application to demonstrate it.  
 
-# Building Out the Complete API
-<img src="https://github.com/peternortonuk/reference/blob/master/_images/API%20design%20for%20the%20people%20collection.PNG" width="600">
-
-# Demonstration Single-Page Application
