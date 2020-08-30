@@ -2,7 +2,7 @@
 
 <img src="https://github.com/peternortonuk/reference/blob/master/_images/Model%20View%20Controller%202.PNG" width="600">
 
-# Summary  
+### Summary  
 1. A user requests to view a page by entering a URL.
 2. The application matches the URL to a predefined **route**.
 3. The **controller action** associated with the route is called.
